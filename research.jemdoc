@@ -121,7 +121,7 @@ S. Guo, C. Shi, C. Yang, C. Zacharias, *Operations Research*, Vol. 74(5), 2310�
 Y.-T. Kuo, C. Shi, Y. Wei,  *ACM Conference on Economics and Computation (EC 2026)*, Rome, Italy.
 
 - [https://arxiv.org/abs/2503.16737 Revenue Maximization under Sequential Price Competition via the Estimation of s-Concave Demand Functions] \n
-D. Bracale, M. Banerjee, Y. Sun, C. Shi, *International Conference on Learning Representations (ICLR 2026)*, Rio de Janeiro, Brazil. [https://iclr.cc/virtual/2026/poster/10007110 \[DOI\]] \n
+D. Bracale, M. Banerjee, Y. Sun, C. Shi, *International Conference on Learning Representations (ICLR 2026)*, Rio de Janeiro, Brazil. [https://proceedings.iclr.cc/paper_files/paper/2026/hash/1eaa1373fe55b223c2dfe1fd29a277d7-Abstract-Conference.html \[DOI\]] \n
 
 - [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4781604 Multiproduct Inventory Systems with Upgrading: Replenishment, Allocation, and Online Learning] \n
 J. Tang, I. Duenyas, C. Shi, N. Yang, *Manufacturing & Service Operations Management*, Vol. 28(2), 537–557, 2026. [https://pubsonline.informs.org/doi/epdf/10.1287/msom.2024.0974 \[DOI\]] \n
@@ -274,17 +274,17 @@ Sichen Guo, Cong Shi, Chaolin Yang \n
 - Context-Aware Value Alignment in Human-Robot Teams Through State-Dependent Reward Learning: An Empirical Study \n
 S. Bhat, J. B. Lyons, C. Shi, X. J. Yang \n
 
-- Leadership Emergence with a Leadership Performance Index in Embodied LLM Multi-Agent Teams \n
-Rongzhi (Peter) Zhang, X. Jessie Yang, Cong Shi \n
-
 - A Linear Matching Bandit Approach to Online Multi-Human Multi-Robot Matching \n
 Yaohui Guo, X. Jessie Yang, Cong Shi \n
 
 - Modeling Trust Propagation in Multi-Human Multi-Robot Teams \n
 Yaohui Guo, X. Jessie Yang, Cong Shi \n
 
+- Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams \n
+R. Zhang, X. J. Yang, C. Shi, *International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)*, Hanoi, Vietnam. \n
+
 - [https://journals.sagepub.com/doi/10.1177/10711813261500038 Association Between Propensity to Trust Automation (PTT) and Personal Characteristics and Traits] \n
-Z. S. Cheng, H. Cui, D. Hidalgo, J. B. Lyons, C. Shi, X. J. Yang, *Proceedings of the Human Factors and Ergonomics Society Annual Meeting*, Reno, NV, 2026. [https://journals.sagepub.com/doi/10.1177/10711813261500038 \[DOI\]] \n
+Z. S. Cheng, H. Cui, D. Hidalgo, J. B. Lyons, C. Shi, X. J. Yang, *Proceedings of the Human Factors and Ergonomics Society Annual Meeting*, Vol. 70(1), 534–540, Reno, NV, 2026. [https://journals.sagepub.com/doi/10.1177/10711813261500038 \[DOI\]] \n
 
 - [https://journals.sagepub.com/doi/10.1177/10711813251370736 Trust Propagation in Multi-Operator Multi-Autonomy (MOMA) Teams: Friends Versus Strangers] \n
 D. T. Hidalgo, Y. Guo, J. B. Lyons, C. Shi, X. J. Yang, *Proceedings of the Human Factors and Ergonomics Society Annual Meeting*, Vol. 69(1), 1742–1748, Chicago, IL, 2025. [https://journals.sagepub.com/doi/10.1177/10711813251370736 \[DOI\]] \n
@@ -299,7 +299,7 @@ Y. Guo, X. J. Yang, C. Shi, *Autonomous Robots*, Vol. 48, Article 20, 2024. [htt
 S. Bhat, J. B. Lyons, C. Shi, X. J. Yang, *International Conference on Human-Robot Interaction (HRI 2024)*, Boulder, CO. [https://ieeexplore.ieee.org/document/10661039 \[DOI\]] \n 
 
 - [https://arxiv.org/abs/2309.05179 Effect of Adapting to Human Preferences on Trust in Human-Robot Teaming] \n
-S. Bhat, J. B. Lyons, C. Shi, X. J. Yang, *AAAI Symposium on Agent Teaming in Mixed-Motive Situations*, Arlington, VA, 2023. [https://ojs.aaai.org/index.php/AAAI-SS/article/view/27642 \[DOI\]] \n 
+S. Bhat, J. B. Lyons, C. Shi, X. J. Yang, *Proceedings of the AAAI Symposium Series (Fall Symposium on Agent Teaming in Mixed-Motive Situations)*, Vol. 2(1), 5–10, Arlington, VA, 2023. [https://ojs.aaai.org/index.php/AAAI-SS/article/view/27642 \[DOI\]] \n 
 
 - [https://arxiv.org/abs/2308.00945 Reward Shaping for Building Trustworthy Robots in Sequential Human-Robot Interaction] \n
 Y. Guo, X. J. Yang, C. Shi, *International Conference on Intelligent Robots and Systems (IROS 2023)*, Detroit, MI. [https://ieeexplore.ieee.org/document/10341904 \[DOI\]] \n 
